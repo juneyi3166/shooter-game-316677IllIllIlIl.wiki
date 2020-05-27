@@ -1,14 +1,19 @@
-Welcome to the shooter-game-316677IllIllIlIl wiki!
+# Introduction
 
-# objects/description:
+## Overview
 
-## Player
-  ### This is an object that player controls
-## Enemy
-  ### This is an enemy that player needs to defeat
-## Bullet
-  ### A basic bullet that can kill player when touched
-## laser
-  ### A laser that can kill player when touched
-## laser 2
-  ### A laser that rotates 16 degrees left side, and 30 degrees right side
+### Welcome to shooter game3166IllIllIlIl Scratch tutorial. This tutorial is for beginner Scratch user.
+
+### In this Tutorial, the reader will learn...
+
+  - Fundamental of clone function
+  - Change appearances of a sprite
+  - Send a Broadcasts
+  - Make custom functions
+
+### The reader should know these following thing before reading this tutorial
+
+  - The reader should know what every block in scratch does.
+  - Understand what loop is
+  - Understand what variable is and know how to create, set or change variable.
+  - Know how to make a sprite or back ground
